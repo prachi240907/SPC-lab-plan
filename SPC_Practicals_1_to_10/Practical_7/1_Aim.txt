@@ -1,0 +1,9 @@
+Experiment No. 7
+Aim: Use arithmetic, relational, logical, assignment, increment/ decrement, and bitwise
+operators
+
+and
+
+print
+
+output.

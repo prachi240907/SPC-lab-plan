@@ -1,0 +1,9 @@
+Experiment No. 8
+Aim: Find the largest of three numbers using ternary operator and convert between int, float,
+and
+
+char
+
+(type
+
+casting).

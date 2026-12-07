@@ -1,0 +1,17 @@
+Experiment No. 1
+Concept Used: Compiler installation (MinGW/ GCC), IDE setup (Code::Blocks),
+preprocessor
+
+directives,
+
+compilation
+
+flow,
+
+and
+
+basic
+
+console
+
+output.

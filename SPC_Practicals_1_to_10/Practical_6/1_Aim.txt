@@ -1,0 +1,5 @@
+Experiment No. 6
+Aim: Show different data types and modifiers, print their size using sizeof(), and do basic
+math
+
+operations.

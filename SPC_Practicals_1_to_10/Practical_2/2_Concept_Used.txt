@@ -1,0 +1,4 @@
+Experiment No. 2
+Concept Used: Basic structure of a C program, single- line (//) and multi- line (/ * */)
+comments,
+main() entry point, printf() function.

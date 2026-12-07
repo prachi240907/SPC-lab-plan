@@ -1,0 +1,2 @@
+Experiment No. 9
+Concept Used: .Formula calculation in C and math.h functions sqrt() and pow().

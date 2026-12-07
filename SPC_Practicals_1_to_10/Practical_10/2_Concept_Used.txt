@@ -1,0 +1,2 @@
+Experiment No. 10
+Concept Used: .if- else if ladder for grade and switch- case for printing remarks.

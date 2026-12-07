@@ -1,0 +1,3 @@
+Experiment No. 6
+Concept Used: char, int, float, double, short, long, unsigned, sizeof() operator, and +, -, *, /,
+%.

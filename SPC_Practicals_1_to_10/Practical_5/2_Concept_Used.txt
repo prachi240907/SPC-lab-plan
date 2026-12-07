@@ -1,0 +1,27 @@
+Experiment No. 5
+Concept Used: int, float, char variables, const keyword, variable naming (like age, marks,
+PI),
+
+and
+
+where
+
+a
+
+variable
+
+works
+
+(global
+
+vs
+
+inside
+
+main
+
+or
+
+a
+
+block).

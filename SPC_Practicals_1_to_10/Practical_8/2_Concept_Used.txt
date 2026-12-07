@@ -1,0 +1,2 @@
+Experiment No. 8
+Concept Used: Ternary operator (? :) and type casting like (float), (int), and (char).

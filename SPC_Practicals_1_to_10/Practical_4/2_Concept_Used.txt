@@ -1,0 +1,26 @@
+Experiment No. 4
+Concept Used: Formatted input ( scanf() ), formatted output ( printf() ), format
+specifiers
+
+(
+%s
+,
+
+%d
+,
+
+%.2f
+),
+
+and
+
+escape
+
+sequences
+
+(
+\n
+,
+
+\t
+)
