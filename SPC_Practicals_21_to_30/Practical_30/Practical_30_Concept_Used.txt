@@ -1,0 +1,2 @@
+Experiment No. 30
+Concept Used: string.h functions (strlen, strcat, strcpy, strcmp) and switch- case menu.

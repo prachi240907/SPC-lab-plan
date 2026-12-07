@@ -1,0 +1,5 @@
+Experiment No. 30
+Aim: Write a menu- driven program to show string functions like strlen, strcat, strcpy, strcmp,
+and
+
+reverse.

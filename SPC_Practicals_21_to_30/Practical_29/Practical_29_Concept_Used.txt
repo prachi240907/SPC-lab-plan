@@ -1,0 +1,5 @@
+Experiment No. 29
+Concept Used: Array of structures (emp[5]) and arrays inside structure (name and 3 subject/
+task
+
+scores).

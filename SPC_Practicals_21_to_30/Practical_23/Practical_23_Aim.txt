@@ -1,0 +1,2 @@
+Experiment No. 23
+Aim: Find all duplicate numbers in an integer array.

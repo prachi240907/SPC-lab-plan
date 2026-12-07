@@ -1,0 +1,2 @@
+Experiment No. 29
+Aim: Store data of 5 employees using an array of structures and an array inside a structure.

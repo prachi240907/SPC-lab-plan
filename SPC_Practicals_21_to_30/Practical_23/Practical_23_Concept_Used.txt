@@ -1,0 +1,2 @@
+Experiment No. 23
+Concept Used: Comparing array elements using two loops to find repeated values.

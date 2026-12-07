@@ -1,0 +1,2 @@
+Experiment No. 25
+Concept Used: Swapping rows and columns of a 2D matrix (t[j] [i] = a[i] [j]).

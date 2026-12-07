@@ -1,0 +1,2 @@
+Experiment No. 26
+Concept Used: struct and array of structures to store multiple student records.

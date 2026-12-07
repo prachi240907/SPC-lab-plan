@@ -1,0 +1,2 @@
+Experiment No. 24
+Aim: Multiply two matrices using 2D arrays.

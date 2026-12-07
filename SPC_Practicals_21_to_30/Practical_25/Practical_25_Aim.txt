@@ -1,0 +1,2 @@
+Experiment No. 25
+Aim: Find the transpose of a matrix using an array.

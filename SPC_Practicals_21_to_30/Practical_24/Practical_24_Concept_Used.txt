@@ -1,0 +1,2 @@
+Experiment No. 24
+Concept Used: 2D arrays and three nested loops for multiplying rows with columns.
