@@ -1,0 +1,2 @@
+Experiment No. 13
+Concept Used: while loop, digit counting, and reversing number using rev = rev * 10 + rem.

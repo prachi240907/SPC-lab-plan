@@ -1,0 +1,2 @@
+Experiment No. 15
+Aim: Use switch- case to check: (i) vowel or consonant, and (ii) positive, negative, or zero.

@@ -1,0 +1,2 @@
+Experiment No. 11
+Aim: Find the sum of first n natural numbers using a while loop.

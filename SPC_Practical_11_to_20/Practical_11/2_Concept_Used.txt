@@ -1,0 +1,2 @@
+Experiment No. 11
+Concept Used: . while loop and sum variable to add numbers from 1 to n.

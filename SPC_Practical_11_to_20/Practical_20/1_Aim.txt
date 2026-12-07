@@ -1,0 +1,2 @@
+Experiment No. 20
+Aim: Make functions for: (a) factorial, (b) prime check, and (c) swapping two numbers.
